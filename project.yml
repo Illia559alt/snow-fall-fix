@@ -7,7 +7,9 @@ targets:
   SnowFall:
     type: application
     platform: iOS
-    sources: [SnowFall]
+    sources:
+      - path: .
+        includes: ["*.swift"]
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.example.snowfall
